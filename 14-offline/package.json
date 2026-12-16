@@ -1,0 +1,1 @@
+{"name":"offline-first-tracker","private":true,"type":"module","scripts":{"start":"node server.js","test":"node --test"},"dependencies":{"express":"^5"}}

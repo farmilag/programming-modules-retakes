@@ -1,0 +1,25 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {randomUUID} from 'node:crypto';
+import {once} from 'node:events';
+import {makeApp} from './server.js';
+test('проверка полей, повторное создание, обновление, сохранение и удаление',async t=>{
+ const dir=mkdtempSync(join(tmpdir(),'tracker-test-'));const file=join(dir,'tasks.json');
+ const s=makeApp(file).listen(0,'127.0.0.1');await once(s,'listening');t.after(()=>{s.close();rmSync(dir,{recursive:true,force:true});});
+ const base='http://127.0.0.1:'+s.address().port+'/api/tasks';
+ const query=(method='GET',suffix='',data)=>fetch(base+suffix,{method,headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+ const item={id:randomUUID(),title:'Тест',priority:'normal',done:false,updatedAt:new Date().toISOString()};
+ assert.equal((await query('POST','',{})).status,400);
+ assert.equal((await query('POST','',item)).status,201);
+ assert.equal((await query('POST','',item)).status,200);
+ assert.equal((await query('PATCH','/unknown',{done:true})).status,404);
+ assert.equal((await (await query('PATCH','/'+item.id,{done:true})).json()).done,true);
+ const restart=makeApp(file).listen(0,'127.0.0.1');await once(restart,'listening');t.after(()=>restart.close());
+ assert.equal((await (await fetch('http://127.0.0.1:'+restart.address().port+'/api/tasks')).json())[0].done,true);
+ assert.equal((await query('DELETE','/'+item.id)).status,204);
+ assert.equal((await query('DELETE','/'+item.id)).status,204);
+ assert.deepEqual(await (await query()).json(),[]);
+});
