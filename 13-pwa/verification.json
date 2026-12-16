@@ -1,0 +1,50 @@
+{
+  "manifest": {
+    "id": "/",
+    "name": "DevPulse",
+    "short_name": "DevPulse",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#eef3f4",
+    "theme_color": "#122538",
+    "icons": [
+      {
+        "src": "/icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "/icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  },
+  "inspected": {
+    "scope": "http://localhost:3051/",
+    "worker": "http://localhost:3051/sw.js",
+    "caches": {
+      "devpulse-v1-static": [
+        "/",
+        "/index.html",
+        "/offline.html",
+        "/style.css",
+        "/app.js",
+        "/manifest.webmanifest",
+        "/icons/icon-192.png",
+        "/icons/icon-512.png"
+      ],
+      "devpulse-v1-data": [
+        "/api/news",
+        "/api/tips"
+      ]
+    }
+  },
+  "tests": [
+    "Tips return stale first and later refresh",
+    "Offline reload preserves cached news time",
+    "Unknown /about offline receives fallback",
+    "Cold offline news returns JSON 503"
+  ]
+}

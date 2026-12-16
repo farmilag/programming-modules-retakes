@@ -1,0 +1,17 @@
+{
+  "name": "devpulse-pwa",
+  "version": "1.0.0",
+  "description": "Local DevPulse PWA caching coursework",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "private": true
+}
