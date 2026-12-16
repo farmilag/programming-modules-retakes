@@ -1,0 +1,76 @@
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #080b10;
+  background: #eaecf1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; min-height: 100vh; }
+.hero {
+  min-height: 296px;
+  position: relative;
+  padding: 68px 24px 70px;
+  text-align: center;
+  background: linear-gradient(105deg, #176270 0%, #0e7f91 100%);
+  box-shadow: 0 11px 22px rgb(23 39 52 / 10%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hero h1 { margin: 0; color: #c8f6ff; font-size: clamp(2.2rem, 5vw, 4.5rem); font-weight: 750; line-height: 1.08; letter-spacing: -.025em; }
+.hero > p { margin: 21px 0 0; color: #a7d9e3; font-size: clamp(1rem, 2vw, 1.35rem); }
+.search { position: absolute; inset: auto 24px 0; transform: translateY(50%); }
+.search input {
+  width: min(100%, 820px);
+  height: 64px;
+  padding-inline: 32px;
+  color: #263345;
+  background: white;
+  border: 1px solid #d5dbe2;
+  border-radius: 4px;
+  font: inherit;
+  font-size: 1.35rem;
+}
+.search input::placeholder { color: #748296; }
+.search input:focus-visible { outline: 3px solid #126d7c; outline-offset: 3px; }
+.results { width: min(calc(100% - 48px), 988px); margin: 80px auto 0; padding-bottom: 48px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.card {
+  min-height: 183px;
+  padding: 22px 18px 19px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 1px solid #e6e8ed;
+  border-radius: 4px;
+  background: white;
+  box-shadow: 0 4px 5px rgb(20 30 43 / 25%);
+}
+.card__badge {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: #fff;
+  background: linear-gradient(#ac5e47, #7a2d2b);
+  border: 1px solid #803c3a;
+}
+.card__badge[data-house="Slytherin"] { background: linear-gradient(#58947e, #285445); border-color: #285445; }
+.card__badge[data-house="Ravenclaw"] { background: linear-gradient(#638abb, #3c597e); border-color: #3c597e; }
+.card__badge[data-house="Hufflepuff"] { background: linear-gradient(#98722a, #765817); border-color: #765817; }
+.card h2 { font-size: 1.1rem; text-decoration: underline; margin: 19px 0 0; }
+.card p { font-size: .82rem; color: #394451; margin: 13px 0 0; line-height: 1.4; }
+.empty { text-align: center; color: #394451; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 800px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 510px) {
+  .hero { min-height: 228px; padding-top: 40px; }
+  .hero > p { margin-top: 14px; }
+  .search input { height: 54px; padding-inline: 14px; font-size: 1rem; }
+  .results { margin-top: 55px; }
+  .cards { grid-template-columns: 1fr; gap: 14px; }
+}
