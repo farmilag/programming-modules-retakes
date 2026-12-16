@@ -1,0 +1,20 @@
+["tone-a.wav","tone-b.wav"]
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Content-Length: 128044
+HTTP/1.1 206 Partial Content
+Content-Range: bytes 0-43/128044
+Content-Length: 44
+HTTP/1.1 416 Range Not Satisfiable
+Content-Range: bytes */128044
+Archive:  /tmp/stream-46141.zip
+    testing: manifest.txt             OK
+    testing: tone-a.wav               OK
+    testing: tone-b.wav               OK
+No errors detected in compressed data of /tmp/stream-46141.zip.
+tone-a.wav
+tone-b.wav
+Unknown archive file: 400
+buffer: 157 ms; peak RSS 87.3 MiB; 50989 gzip bytes
+stream: 135 ms; peak RSS 64.6 MiB; 50989 gzip bytes
+Интерфейс Chromium: выбор файла и скачивание ZIP подтверждены.
