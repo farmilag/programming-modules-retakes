@@ -1,0 +1,36 @@
+
+> sequelize-news-models@1.0.0 start
+> node queries.js
+
+1. findAll: [
+  'Открытие обсерватории',
+  'Ночь музеев',
+  'Проект велодорожки',
+  'Школьный научный фестиваль'
+]
+2. findByPk: 1 Открытие обсерватории
+3. where published: [
+  'Открытие обсерватории',
+  'Ночь музеев',
+  'Школьный научный фестиваль'
+]
+4. include category: [
+  [ 'Открытие обсерватории', 'Наука' ],
+  [ 'Ночь музеев', 'Культура' ],
+  [ 'Проект велодорожки', 'Город' ],
+  [ 'Школьный научный фестиваль', 'Наука' ]
+]
+5. create: 5 Заметка редакции false
+
+> sequelize-news-models@1.0.0 test
+> node --test
+
+✔ sync, seed, query filtering, 1:N and insert (204.599387ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 427.688366

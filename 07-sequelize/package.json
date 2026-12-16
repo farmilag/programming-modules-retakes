@@ -1,0 +1,1 @@
+{"name":"sequelize-news-models","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node queries.js","test":"node --test"},"dependencies":{"pg":"^8.16.0","pg-hstore":"^2.3.4","pg-mem":"^3.0.0","sequelize":"^6.37.7"}}
