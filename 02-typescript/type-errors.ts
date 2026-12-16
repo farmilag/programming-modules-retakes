@@ -1,0 +1,13 @@
+import { formatPrice, clamp, logMessage, repeat, describeUser } from "../src/functions.js";
+let title: string = "Книга";
+title = 123;
+let pages: number = 300;
+pages = "много";
+let isRead: boolean = false;
+isRead = 1;
+let userName: string = null;
+formatPrice("100");
+clamp(5, 0);
+logMessage(123);
+repeat("abc", "дважды");
+describeUser("Анна", false);

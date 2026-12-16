@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "esnext", "module": "nodenext", "strict": true,
+    "rootDir": ".", "outDir": "./dist",
+    "forceConsistentCasingInFileNames": true, "skipLibCheck": true,
+    "noEmitOnError": true
+  },
+  "include": ["index.ts", "library.ts", "functions.ts"], "exclude": ["node_modules", "dist"]
+}

@@ -1,0 +1,1 @@
+{"name":"ts-practice-1","version":"1.0.0","private":true,"type":"module","scripts":{"build":"tsc -p tsconfig.json","start":"node dist/index.js","check:errors":"tsc -p tsconfig.errors.json","test":"npm run build && node --test"},"devDependencies":{"typescript":"5.9.3"}}

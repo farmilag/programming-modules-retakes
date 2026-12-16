@@ -1,0 +1,20 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ts-practice-1@1.0.0 test
+> npm run build && node --test
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ts-practice-1@1.0.0 build
+> tsc -p tsconfig.json
+
+✔ library creates unread books, marks immutably and counts the read ones (0.726874ms)
+✔ functions handle default and optional arguments and clamp boundaries (11.998231ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 89.163288

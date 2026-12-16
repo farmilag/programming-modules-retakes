@@ -1,0 +1,25 @@
+
+> ts-practice-1@1.0.0 start
+> node dist/index.js
+
+{
+  studentName: 'Анна',
+  studentAge: 20,
+  isEnrolled: true,
+  middleName: null,
+  hobby: undefined,
+  city: 'Санкт-Петербург',
+  population: 5600000,
+  isCapital: false,
+  userName: null
+}
+1 234,50 ₽
+10
+Привет
+abcabc !!!
+Иван Иван, возраст: 25
+undefined
+«1984», Джордж Оруэлл, 1949 — прочитана
+«Мастер и Маргарита», Михаил Булгаков, 1967 — не прочитана
+«Преступление и наказание», Фёдор Достоевский, 1866 — прочитана
+Прочитано книг: 2
