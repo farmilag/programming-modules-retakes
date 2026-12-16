@@ -1,0 +1,13 @@
+200 /
+200 /about
+200 /server-demo
+200 /client-demo
+200 /blog/nextjs-vvedenie
+200 /blog/react-osnovy
+200 /products/1
+200 /products/2
+200 /products/3
+404 /products/unknown
+Сообщение ServerDemo присутствует в журнале сервера.
+npm run lint, npm run build, npm run typecheck: успешно.
+Интерактивная проверка не выполнена: Chromium недоступен.
