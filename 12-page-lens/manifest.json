@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Page Lens","version":"1.0.0","permissions":["activeTab","scripting","storage"],"background":{"service_worker":"worker.js","type":"module"},"action":{"default_popup":"popup.html"}}
