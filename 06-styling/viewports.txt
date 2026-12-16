@@ -1,0 +1,4 @@
+375 px: {"columns":1,"count":4,"overflow":false,"linkWidth":343,"gridWidth":343}
+768 px: {"columns":2,"count":4,"overflow":false,"linkWidth":274,"gridWidth":712}
+1280 px: {"columns":4,"count":4,"overflow":false,"linkWidth":274,"gridWidth":1192}
+Кнопка «в корзину» переключает состояние.
