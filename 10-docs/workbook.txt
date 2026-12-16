@@ -1,0 +1,9 @@
+Сводка [{"workbookViewId":0,"rightToLeft":false,"state":"frozen","xSplit":0,"ySplit":1,"topLeftCell":"A2","showRuler":true,"showRowColHeaders":true,"showGridLines":true,"zoomScale":100,"zoomScaleNormal":100}] "A1:E2"
+[null,"Заказ","Дата","Клиент","Статус","Сумма"]
+[null,2,"2026-12-02","Учебный заказ Б","paid",{"formula":"SUM('Позиции'!E2:E3)","result":1350}]
+[null,"Итого",null,null,null,{"formula":"SUM(E2:E2)","result":1350}]
+[null,"Число заказов",null,null,null,{"formula":"COUNTA(A2:A2)","result":1}]
+Позиции [{"workbookViewId":0,"rightToLeft":false,"state":"frozen","xSplit":0,"ySplit":1,"topLeftCell":"A2","showRuler":true,"showRowColHeaders":true,"showGridLines":true,"zoomScale":100,"zoomScaleNormal":100}] "A1:E3"
+[null,"Заказ","Товар","Количество","Цена","Сумма"]
+[null,2,"Папка архивная",3,370,{"formula":"C2*D2","result":1110}]
+[null,2,"Блокнот",2,120,{"formula":"C3*D3","result":240}]
